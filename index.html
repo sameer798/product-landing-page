@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Modern landing page with responsive design and smooth animations">
+    <title>TechNova - Premium Technology Products</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Fixed Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="container navbar-content">
+            <div class="navbar-logo">
+                <img src="assets/logo.png" alt="TechNova Logo" class="logo-img">
+                <span class="logo-text">TechNova</span>
+            </div>
+            <nav class="navbar-nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#products" class="nav-link">Product</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle mobile menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section with Video -->
+    <section class="hero" id="home">
+        <div class="hero-video-container">
+            <!-- Using animated background instead of video for better compatibility -->
+            <div class="hero-background">
+                <div class="animated-gradient"></div>
+                <div class="floating-particles">
+                    <span class="particle"></span>
+                    <span class="particle"></span>
+                    <span class="particle"></span>
+                    <span class="particle"></span>
+                    <span class="particle"></span>
+                    <span class="particle"></span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h1 class="hero-title">Welcome to the Future</h1>
+                <p class="hero-subtitle">Experience innovation like never before</p>
+                <button class="hero-cta">Explore Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Slider Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <h2 class="section-title">Our Premium Products</h2>
+            <p class="section-subtitle">Discover cutting-edge technology designed for you</p>
+
+            <div class="slider-container">
+                <button class="slider-btn slider-btn-prev" id="prevBtn" aria-label="Previous slide">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M15 18l-6-6 6-6" />
+                    </svg>
+                </button>
+
+                <div class="slider-wrapper">
+                    <div class="slider-track" id="sliderTrack">
+                        <!-- Product Card 1 -->
+                        <div class="product-card">
+                            <div class="product-image-container">
+                                <img src="assets/product1.png" alt="Premium Wireless Headphones" class="product-image">
+                            </div>
+                            <div class="product-content">
+                                <h3 class="product-name">Premium Wireless Headphones</h3>
+                                <p class="product-description">Immersive sound quality with active noise cancellation
+                                    and 30-hour battery life.</p>
+                                <button class="product-btn">View Details</button>
+                            </div>
+                        </div>
+
+                        <!-- Product Card 2 -->
+                        <div class="product-card">
+                            <div class="product-image-container">
+                                <img src="assets/product2.png" alt="Smart Watch Pro" class="product-image">
+                            </div>
+                            <div class="product-content">
+                                <h3 class="product-name">Smart Watch Pro</h3>
+                                <p class="product-description">Track your fitness goals with advanced health monitoring
+                                    and sleek design.</p>
+                                <button class="product-btn">View Details</button>
+                            </div>
+                        </div>
+
+                        <!-- Product Card 3 -->
+                        <div class="product-card">
+                            <div class="product-image-container">
+                                <img src="assets/product3.png" alt="Wireless Earbuds Elite" class="product-image">
+                            </div>
+                            <div class="product-content">
+                                <h3 class="product-name">Wireless Earbuds Elite</h3>
+                                <p class="product-description">Crystal clear audio in a compact design with seamless
+                                    connectivity.</p>
+                                <button class="product-btn">View Details</button>
+                            </div>
+                        </div>
+
+                        <!-- Product Card 4 -->
+                        <div class="product-card">
+                            <div class="product-image-container">
+                                <img src="assets/product4.png" alt="Portable Bluetooth Speaker" class="product-image">
+                            </div>
+                            <div class="product-content">
+                                <h3 class="product-name">Portable Bluetooth Speaker</h3>
+                                <p class="product-description">360° sound with deep bass and water-resistant design for
+                                    any adventure.</p>
+                                <button class="product-btn">View Details</button>
+                            </div>
+                        </div>
+
+                        <!-- Duplicate first cards for infinite loop effect -->
+                        <div class="product-card">
+                            <div class="product-image-container">
+                                <img src="assets/product1.png" alt="Premium Wireless Headphones" class="product-image">
+                            </div>
+                            <div class="product-content">
+                                <h3 class="product-name">Premium Wireless Headphones</h3>
+                                <p class="product-description">Immersive sound quality with active noise cancellation
+                                    and 30-hour battery life.</p>
+                                <button class="product-btn">View Details</button>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <div class="product-image-container">
+                                <img src="assets/product2.png" alt="Smart Watch Pro" class="product-image">
+                            </div>
+                            <div class="product-content">
+                                <h3 class="product-name">Smart Watch Pro</h3>
+                                <p class="product-description">Track your fitness goals with advanced health monitoring
+                                    and sleek design.</p>
+                                <button class="product-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="slider-btn slider-btn-next" id="nextBtn" aria-label="Next slide">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 18l6-6-6-6" />
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Slider Indicators -->
+            <div class="slider-indicators" id="sliderIndicators">
+                <span class="indicator active" data-index="0"></span>
+                <span class="indicator" data-index="1"></span>
+                <span class="indicator" data-index="2"></span>
+                <span class="indicator" data-index="3"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">About TechNova</h2>
+            <p class="about-text">
+                We are dedicated to bringing you the latest in technology innovation.
+                Our products combine cutting-edge design with exceptional performance,
+                ensuring you stay ahead in the digital age.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-text">Have questions? We'd love to hear from you. Send us a message!</p>
+
+            <div class="contact-wrapper">
+                <!-- Contact Form (Left Side) -->
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Full Name *</label>
+                                <input type="text" id="name" name="name" class="form-input" placeholder="John Doe"
+                                    required>
+                                <span class="form-error" id="nameError"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email Address *</label>
+                                <input type="email" id="email" name="email" class="form-input"
+                                    placeholder="john@example.com" required>
+                                <span class="form-error" id="emailError"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone" class="form-label">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" class="form-input"
+                                    placeholder="+1 (555) 123-4567">
+                                <span class="form-error" id="phoneError"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject" class="form-label">Subject *</label>
+                                <select id="subject" name="subject" class="form-input" required>
+                                    <option value="">Select a subject</option>
+                                    <option value="general">General Inquiry</option>
+                                    <option value="product">Product Information</option>
+                                    <option value="support">Technical Support</option>
+                                    <option value="partnership">Partnership</option>
+                                    <option value="other">Other</option>
+                                </select>
+                                <span class="form-error" id="subjectError"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message *</label>
+                            <textarea id="message" name="message" class="form-input form-textarea" rows="5"
+                                placeholder="Tell us how we can help you..." required></textarea>
+                            <span class="form-error" id="messageError"></span>
+                        </div>
+
+                        <button type="submit" class="contact-btn">
+                            <span class="btn-text">Send Message</span>
+                            <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+                            </svg>
+                        </button>
+                    </form>
+
+                    <div class="success-message" id="successMessage">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                            <polyline points="22 4 12 14.01 9 11.01" />
+                        </svg>
+                        <h3>Message Sent Successfully!</h3>
+                        <p>Thank you for contacting us. We'll get back to you soon.</p>
+                    </div>
+                </div>
+
+                <!-- Contact Information (Right Side) -->
+                <div class="contact-info">
+                    <div class="contact-info-card">
+                        <div class="info-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                <polyline points="22,6 12,13 2,6" />
+                            </svg>
+                        </div>
+                        <h3 class="info-title">Email Us</h3>
+                        <p class="info-detail">contact@technova.com</p>
+                        <p class="info-detail">support@technova.com</p>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="info-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
+                        </div>
+                        <h3 class="info-title">Call Us</h3>
+                        <p class="info-detail">+1 (555) 123-4567</p>
+                        <p class="info-detail">+1 (555) 987-6543</p>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="info-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                        </div>
+                        <h3 class="info-title">Visit Us</h3>
+                        <p class="info-detail">123 Innovation Drive</p>
+                        <p class="info-detail">San Francisco, CA 94105</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 TechNova. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
